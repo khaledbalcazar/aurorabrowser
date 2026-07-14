@@ -1,0 +1,22 @@
+{
+  "name": "aurora-browser",
+  "productName": "Aurora",
+  "version": "0.1.0",
+  "description": "El navegador de las ideas simples.",
+  "author": "Aurora Inc.", 
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.aurora.browser",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
