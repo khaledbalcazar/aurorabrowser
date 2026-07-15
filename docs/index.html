@@ -1,1 +1,245 @@
-<h1>Hola GitHub Pages</h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Browser | Navegador Chromium con estética Safari</title>
+    <style>
+        :root {
+            --bg-color: #f5f5f7;
+            --text-color: #1d1d1f;
+            --card-bg: rgba(255, 255, 255, 0.7);
+            --border-color: rgba(0, 0, 0, 0.1);
+            --accent: #0071e3;
+            --accent-hover: #0077ed;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+            background-image: radial-gradient(circle at 50% 0%, #ffffff 0%, transparent 70%);
+        }
+
+        /* Estilo translúcido tipo acrílico/vibrancy */
+        .glass {
+            background: var(--card-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid var(--border-color);
+            background: rgba(245, 245, 247, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #515154;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            transition: background 0.2s;
+        }
+
+        .btn:hover { background: var(--accent-hover); }
+
+        .section-title {
+            font-size: 1.8rem;
+            text-align: center;
+            margin: 3rem 0 2rem;
+            font-weight: 600;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .feature-card {
+            padding: 1.5rem;
+        }
+
+        .feature-card h3 {
+            margin-top: 0;
+            font-size: 1.1rem;
+        }
+
+        .feature-card p {
+            color: #515154;
+            font-size: 0.95rem;
+            margin-bottom: 0;
+        }
+
+        pre {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 1.5rem;
+            border-radius: 12px;
+            overflow-x: auto;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th { font-weight: 600; }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            color: #86868b;
+            font-size: 0.85rem;
+            margin-top: 3rem;
+            border-top: 1px solid var(--border-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Aurora Browser</h1>
+        <nav>
+            <a href="#funciones">Funciones</a>
+            <a href="#atajos">Atajos</a>
+            <a href="#desarrollo">Desarrollo</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Navegador Chromium con estética Safari</h2>
+            <p>Construido sobre Electron para Windows. Barra unificada translúcida, controles estilo semáforo y una experiencia limpia centrada en lo que importa.</p>
+            <a href="#desarrollo" class="btn">Instalar y probar</a>
+        </section>
+
+        <h2 id="funciones" class="section-title">Funciones Principales</h2>
+        <div class="features-grid">
+            <div class="feature-card glass">
+                <h3>🛡️ Privacidad y Seguridad</h3>
+                <p>Bloqueo de rastreadores integrado y ventana privada (Ctrl+Mayús+N) efímera con distintivo morado. Informe de privacidad en tu inicio.</p>
+            </div>
+            <div class="feature-card glass">
+                <h3>🎨 Interfaz Minimalista</h3>
+                <p>Barra de direcciones centrada que muestra solo el dominio, pestañas dinámicas con separadores y fondo translúcido (Acrílico en Windows 11).</p>
+            </div>
+            <div class="feature-card glass">
+                <h3>⚙️ Gestión Total</h3>
+                <p>Centro de configuración de fácil acceso, panel de descargas con progreso en vivo (Ctrl+J) y menú principal (⋯) simplificado.</p>
+            </div>
+            <div class="feature-card glass">
+                <h3>📖 Lista de Lectura</h3>
+                <p>Guarda artículos (Ctrl+Mayús+D) y ábrelos rápidamente desde la barra lateral retráctil.</p>
+            </div>
+        </div>
+
+        <h2 id="atajos" class="section-title">Atajos de Teclado</h2>
+        <div class="glass" style="padding: 1rem;">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Atajo</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Ctrl + T / Ctrl + N</td><td>Nueva pestaña / Nueva ventana</td></tr>
+                    <tr><td>Ctrl + Mayús + N</td><td>Nueva ventana privada</td></tr>
+                    <tr><td>Ctrl + J</td><td>Abrir descargas</td></tr>
+                    <tr><td>Ctrl + W</td><td>Cerrar pestaña</td></tr>
+                    <tr><td>Ctrl + Mayús + T</td><td>Reabrir pestaña cerrada</td></tr>
+                    <tr><td>Ctrl + L</td><td>Enfocar la barra de direcciones</td></tr>
+                    <tr><td>Ctrl + F</td><td>Buscar en la página</td></tr>
+                    <tr><td>Ctrl + Mayús + D / L</td><td>Añadir / Mostrar lista de lectura</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="desarrollo" class="section-title">Desarrollo e Instalación</h2>
+        <div class="glass" style="padding: 2rem;">
+            <p><strong>Requisitos:</strong> Windows 10/11 y Node.js 18 o superior.</p>
+            <p>Para clonar, instalar dependencias y ejecutar en modo desarrollo:</p>
+            <pre><code>npm install
+npm start</code></pre>
+            <p>Para empaquetar y generar un instalador <code>.exe</code> en la carpeta <code>dist/</code>:</p>
+            <pre><code>npm run dist</code></pre>
+            
+            <h3 style="margin-top: 2rem;">Estructura del Proyecto</h3>
+            <pre><code>main.js            Proceso principal (ventana, pestañas, IPC)
+preload.js         Puente seguro (contextBridge)
+ui/index.html      Barra unificada, barra lateral
+ui/style.css       Estilos acrílicos y píldoras
+ui/renderer.js     Lógica de la interfaz
+ui/startpage.html  Página de inicio (autónoma)</code></pre>
+        </div>
+    </main>
+
+    <footer>
+        <p>Aurora Browser. Construido sobre Electron y Chromium.</p>
+    </footer>
+
+</body>
+</html>
